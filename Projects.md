@@ -1,0 +1,38 @@
+# ▦ ideas that refused to stay in the sketchbook
+
+**`dream in pixels. create without limits.`**
+
+Some become software you can use today. Some are experiments. Others are still finding their shape. Every little world has a place in the studio. ♡
+
+## ✧ ready to explore
+
+| Project | Inside | Start here |
+| --- | --- | --- |
+| Byte.exe | A Windows x64 desktop companion starring the studio’s original pixel cat. | [Byte’s guide](Byte.exe) |
+| CyberStudios VS Code themes | Eight standalone color themes in the v1.0.0 installer collection. | [VS Code themes](VS-Code-Themes) |
+| Cybercore Cotton Candy | Soft & Vivid VS Code settings presets and Blender XML themes. | [Theme library](Theme-Library) |
+| TipsyZois | An inZOI gameplay mod with intoxication stages, emotions, interactions, and hangovers. | [Project page](https://cyberthreed.github.io/CyberStudios/projects/tipsyzois.html) |
+
+For mod downloads and current release details, visit [cyberthreed on Nexus Mods](https://www.nexusmods.com/profile/cyberthreed).
+
+## ⌘ taking shape
+
+**CyberCore Gameplay · in development**
+
+A framework for inZOI modules exploring shared context, memory, and persistence for more connected simulation experiences.
+
+**FamilyTies · in development**
+
+A developing CyberCore module about family connections, social memories, and relationships with a past.
+
+## ☁ still dreaming
+
+**Cybercore Theme Studio · planned**
+
+A palette workshop for creating and exporting custom VS Code colors.
+
+**Cybercore WebOS · planned**
+
+A browser desktop full of tiny applications and nostalgic internet energy.
+
+[Explore the illustrated project directory](https://cyberthreed.github.io/CyberStudios/projects/) · [Find the CyberSpace Discord](https://cyberspacelink.carrd.co/)

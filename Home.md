@@ -1,1 +1,31 @@
-Welcome to the CyberStudios wiki!
+# ♡ welcome to cyberstudios.exe ✧
+
+**`dream in pixels. create without limits.`**
+
+☁️　🎀　🖥️　💿　✧　🐈‍⬛
+
+*somewhere between a daydream and a computer screen.*
+
+Welcome to the CyberStudios knowledge base: a little home for theme downloads, desktop companions, project notes, and the practical details behind the daydreams.
+
+CyberStudios is an independent creative technology studio exploring game development, artificial intelligence, digital art, interactive experiences, and creative coding. Made for the curious, the creative, and the ghosts in the machine. ♡
+
+## ✧ pick a window
+
+| Window | Inside |
+| --- | --- |
+| [☁ Getting started](Getting-Started) | Find a project, choose the right download, and make yourself at home. |
+| [🎨 Theme library](Theme-Library) | VS Code palettes and Cybercore Cotton Candy for Blender. |
+| [⌘ VS Code themes](VS-Code-Themes) | Eight standalone themes, plus the original Cotton Candy settings presets. |
+| [✿ Blender themes](Blender-Themes) | Cotton Candy Soft & Vivid XML downloads and installation. |
+| [🐈‍⬛ Byte.exe](Byte.exe) | Meet the studio’s tiny Windows desktop resident. |
+| [▦ Project directory](Projects) | Released projects, developing systems, and ideas still taking shape. |
+| [♡ About CyberStudios](About-CyberStudios) | The studio, its palette, and its resident digital dreamers. |
+
+## ♡ beyond this little window
+
+[✧ Enter the illustrated CyberStudios website](https://cyberthreed.github.io/CyberStudios/) · [💾 Official releases](https://github.com/cyberthreed/CyberStudios/releases) · [♡ Join the CyberSpace Discord](https://cyberspacelink.carrd.co/)
+
+The website has the pastel desktop windows, artwork, and interactive previews. This GitHub Wiki keeps the guides close to the source.
+
+![Cy, CyberStudios’ resident digital dreamer](https://raw.githubusercontent.com/cyberthreed/CyberStudios/main/site/assets/cy-working.webp)
