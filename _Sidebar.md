@@ -9,6 +9,7 @@
 - [✿ Blender themes](Blender-Themes)
 - [🐈‍⬛ Byte.exe](Byte.exe)
 - [▦ Projects](Projects)
+- [▒ ASCII ART](ASCII-Art)
 - [♡ About the studio](About-CyberStudios)
 
 ### ✧ beyond the wiki

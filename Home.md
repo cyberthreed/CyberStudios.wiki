@@ -20,6 +20,7 @@ CyberStudios is an independent creative technology studio exploring game develop
 | [✿ Blender themes](Blender-Themes) | Cotton Candy Soft & Vivid XML downloads and installation. |
 | [🐈‍⬛ Byte.exe](Byte.exe) | Meet the studio’s tiny Windows desktop resident. |
 | [▦ Project directory](Projects) | Released projects, developing systems, and ideas still taking shape. |
+| [▒ ASCII ART](ASCII-Art) | The ASCII Apparition Exhibition and other pieces made of characters. |
 | [♡ About CyberStudios](About-CyberStudios) | The studio, its palette, and its resident digital dreamers. |
 
 ## ♡ beyond this little window
