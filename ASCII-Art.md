@@ -1,8 +1,24 @@
-# ▒ ASCII ART ✧
+# ✧ ASCII ART ♡
 
 **`dream in pixels. create without limits.`**
 
-*a small gallery of things made from characters.*
+*a little exhibition of things made from characters and code.*
+
+Welcome to the ASCII corner of CyberStudios!
+
+Here you'll find animated artworks, interactive experiments, and digital apparitions I've been building one character at a time.
+
+**Currently exhibiting:**
+
+**#00 · The Machine Dreams of Angels**
+
+*something sacred inside obsolete hardware.*
+
+[♡ Enter the exhibition](https://cyberthreed.github.io/CyberStudios/ascii-art/exhibition/00-the-machine-dreams-of-angels/)
+
+[✧ Explore the full gallery](https://cyberthreed.github.io/CyberStudios/ascii-art/)
+
+More experiments will find their way here as they're finished. ♡
 
 ---
 
