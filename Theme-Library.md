@@ -10,7 +10,7 @@ Pastel daydreams, midnight terminals, forest greens, and quiet concrete. A palet
 | --- | --- | --- |
 | CyberStudios VS Code library | Eight standalone VSIX color themes; five dark, three light. | [Themes & installation](VS-Code-Themes) |
 | Cybercore Cotton Candy for VS Code | Soft & Vivid settings presets using GitHub Theme. | [Original Cotton Candy guide](https://github.com/cyberthreed/CyberStudios/tree/main/themes/vscode/cybercore-cotton-candy) |
-| Cybercore Cotton Candy for Blender | Soft & Vivid native XML theme files. | [Blender downloads & installation](Blender-Themes) |
+| CyberStudios Blender themes | Twenty native XML themes: Cotton Candy Soft & Vivid, plus soft feminine and grounded masculine palettes. | [Blender downloads & installation](Blender-Themes) |
 
 [♡ Open the illustrated theme library](https://cyberthreed.github.io/CyberStudios/themes/)
 
@@ -20,4 +20,4 @@ The website’s VS Code code sketches use the actual theme palettes. Blender’s
 
 For compatibility details and the limits of the checks performed, read the collection’s source guide and validation notes.
 
-[VS Code source & validation](https://github.com/cyberthreed/CyberStudios/tree/main/themes/vscode) · [Blender source & validation](https://github.com/cyberthreed/CyberStudios/tree/main/themes/blender/cybercore%20cotton%20candy)
+[VS Code source & validation](https://github.com/cyberthreed/CyberStudios/tree/main/themes/vscode) · [Blender source & validation](https://github.com/cyberthreed/CyberStudios/tree/main/themes/blender)

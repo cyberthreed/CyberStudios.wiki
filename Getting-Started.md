@@ -10,9 +10,9 @@ Start with [VS Code themes](VS-Code-Themes). The v1.0.0 installer ZIP contains e
 
 The original Cybercore Cotton Candy Soft & Vivid presets use settings JSON and GitHub Theme. Follow their separate guide rather than installing them as VSIX files.
 
-## ✿ a little cotton candy for Blender
+## ✿ twenty little worlds for Blender
 
-Visit [Blender themes](Blender-Themes), download Soft or Vivid as an XML file, then install it through **Edit → Preferences → Themes → Install…**.
+Visit [Blender themes](Blender-Themes), download any of the twenty XML themes, then install one through **Edit → Preferences → Themes → Install…**.
 
 The HTML palette preview is for exploring colors. Blender installs the XML.
 

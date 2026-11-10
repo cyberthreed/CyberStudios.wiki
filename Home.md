@@ -15,9 +15,9 @@ CyberStudios is an independent creative technology studio exploring game develop
 | Window | Inside |
 | --- | --- |
 | [☁ Getting started](Getting-Started) | Find a project, choose the right download, and make yourself at home. |
-| [🎨 Theme library](Theme-Library) | VS Code palettes and Cybercore Cotton Candy for Blender. |
+| [🎨 Theme library](Theme-Library) | VS Code palettes and twenty themes for Blender. |
 | [⌘ VS Code themes](VS-Code-Themes) | Eight standalone themes, plus the original Cotton Candy settings presets. |
-| [✿ Blender themes](Blender-Themes) | Cotton Candy Soft & Vivid XML downloads and installation. |
+| [✿ Blender themes](Blender-Themes) | Twenty XML themes, the Theme Switcher add-on, and installation. |
 | [🐈‍⬛ Byte.exe](Byte.exe) | Meet the studio’s tiny Windows desktop resident. |
 | [▦ Project directory](Projects) | Released projects, developing systems, and ideas still taking shape. |
 | [▒ ASCII ART](ASCII-Art) | The ASCII Apparition Exhibition and other pieces made of characters. |
