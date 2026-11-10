@@ -4,7 +4,7 @@
 
 Twenty native XML themes for Blender: the original Cybercore Cotton Candy pair, nine soft feminine palettes, and nine grounded masculine palettes.
 
-[💾 Download the collection ZIP](https://github.com/cyberthreed/CyberStudios/releases/download/blender-themes-v1.1.0/CyberStudios-Blender-Themes-1.1.0.zip) · [Release notes](https://github.com/cyberthreed/CyberStudios/releases/tag/blender-themes-v1.1.0) · [✧ Explore the gallery](https://cyberthreed.github.io/CyberStudios/themes/blender/gallery.html)
+[💾 Download the collection ZIP](https://github.com/cyberthreed/CyberStudios/releases/download/blender-themes-v1.1.0/CyberStudios-Blender-Themes-1.1.0.zip) · [Release notes](https://github.com/cyberthreed/CyberStudios/releases/tag/blender-themes-v1.1.0) · [✧ Explore the gallery](https://cyberthreed.github.io/CyberStudios/themes/blender/gallery.html) · [🧩 Get the Theme Switcher add-on](https://github.com/cyberthreed/CyberStudios/releases/download/blender-theme-switcher-v1.0.0/cyberstudios_theme_switcher-1.0.0.zip)
 
 ## ♡ cybercore cotton candy
 

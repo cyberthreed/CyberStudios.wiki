@@ -16,6 +16,8 @@ Visit [Blender themes](Blender-Themes), download any of the twenty XML themes, t
 
 The HTML palette preview is for exploring colors. Blender installs the XML.
 
+Prefer a switcher? The [Theme Switcher add-on](https://github.com/cyberthreed/CyberStudios/releases/download/blender-theme-switcher-v1.0.0/cyberstudios_theme_switcher-1.0.0.zip) bundles all twenty themes ([details](https://cyberthreed.github.io/CyberStudios/projects/theme-switcher.html)).
+
 ## 🐈‍⬛ a tiny companion
 
 Visit [Byte.exe](Byte.exe), download the Windows x64 ZIP from the official release, and extract it before opening the application. Keep its extracted files together.
