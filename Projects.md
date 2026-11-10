@@ -12,6 +12,7 @@ Some become software you can use today. Some are experiments. Others are still f
 | CyberStudios VS Code themes | Eight standalone color themes in the v1.0.0 installer collection. | [VS Code themes](VS-Code-Themes) |
 | Cybercore Cotton Candy | Soft & Vivid VS Code settings presets. | [Theme library](Theme-Library) |
 | CyberStudios Blender themes | Twenty Blender XML themes, plus the Theme Switcher add-on for applying them. | [Blender themes](Blender-Themes) |
+| CyberStudios Theme Switcher | A Blender add-on for switching, saving, importing, and exporting interface themes, with all twenty CyberStudios themes bundled. | [Add-on page](https://cyberthreed.github.io/CyberStudios/projects/theme-switcher.html) |
 | TipsyZois | An inZOI gameplay mod with intoxication stages, emotions, interactions, and hangovers. | [Project page](https://cyberthreed.github.io/CyberStudios/projects/tipsyzois.html) |
 
 For mod downloads and current release details, visit [cyberthreed on Nexus Mods](https://www.nexusmods.com/profile/cyberthreed).
