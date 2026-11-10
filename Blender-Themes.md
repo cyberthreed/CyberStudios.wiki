@@ -54,7 +54,7 @@ If your browser displays the XML instead of downloading it, open the [source fol
 
 ## ✦ prefer a switcher?
 
-The [CyberStudios Theme Switcher](https://cyberthreed.github.io/CyberStudios/projects/theme-switcher.html) add-on bundles all twenty themes and lets you switch, save, import, and export Blender themes from Preferences. [Get the add-on](https://github.com/cyberthreed/CyberStudios/releases/tag/blender-theme-switcher-v0.2.0) (v0.2.0, Blender 4.2 or newer).
+The [CyberStudios Theme Switcher](https://cyberthreed.github.io/CyberStudios/projects/theme-switcher.html) add-on bundles all twenty themes and lets you switch, save, import, and export Blender themes from Preferences. [Get the add-on](https://github.com/cyberthreed/CyberStudios/releases/tag/blender-theme-switcher-v1.0.0) (v1.0.0, Blender 4.2 or newer).
 
 ## ☁ compatibility notes
 
