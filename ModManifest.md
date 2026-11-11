@@ -10,14 +10,14 @@ It never extracts, executes, modifies, or uploads anything.
 
 [v0.1.0 release](https://github.com/CyberStudiosTM/ModManifest/releases/tag/v0.1.0) · [Source on GitHub](https://github.com/CyberStudiosTM/ModManifest) · [README](https://github.com/CyberStudiosTM/ModManifest#readme) · [Changelog](https://github.com/CyberStudiosTM/ModManifest/blob/main/CHANGELOG.md) · [Report an issue](https://github.com/CyberStudiosTM/ModManifest/issues)
 
-Requires Python 3.11 or newer. ModManifest v0.1.0 is distributed through GitHub Releases and is not published on PyPI, so `pip install modmanifest` will not install it. Download the wheel from the release assets, then:
+Requires Python 3.11 or newer. ModManifest v0.1.0 is published on [PyPI](https://pypi.org/project/modmanifest/) and as GitHub Release assets.
 
 ```bash
-pip install modmanifest-0.1.0-py3-none-any.whl
+python -m pip install modmanifest
 modmanifest inspect "./MyMod"
 ```
 
-Or install from source:
+Or download the wheel from the release assets (`pip install modmanifest-0.1.0-py3-none-any.whl`), or install from source:
 
 ```bash
 git clone https://github.com/CyberStudiosTM/ModManifest.git
