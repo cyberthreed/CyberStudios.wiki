@@ -19,6 +19,8 @@ CyberStudios is an independent creative technology studio exploring game develop
 | [⌘ VS Code themes](VS-Code-Themes) | Eight standalone themes, plus the original Cotton Candy settings presets. |
 | [✿ Blender themes](Blender-Themes) | Twenty XML themes, the Theme Switcher add-on, and installation. |
 | [🐈‍⬛ Byte.exe](Byte.exe) | Meet the studio’s tiny Windows desktop resident. |
+| [👻 GhostPort](GhostPort) | A tiny local-first CLI for inspecting TCP ports, listening processes, and HTTP responses. |
+| [▤ ModManifest](ModManifest) | A read-only CLI that inspects, validates, and audits Sims 4 and inZOI mod packages. |
 | [▦ Project directory](Projects) | Released projects, developing systems, and ideas still taking shape. |
 | [▒ ASCII ART](ASCII-Art) | The ASCII Apparition Exhibition and other pieces made of characters. |
 | [♡ About CyberStudios](About-CyberStudios) | The studio, its palette, and its resident digital dreamers. |
