@@ -9,6 +9,8 @@ Some become software you can use today. Some are experiments. Others are still f
 | Project | Inside | Start here |
 | --- | --- | --- |
 | Byte.exe | A Windows x64 desktop companion starring the studio’s original pixel cat. | [Byte’s guide](Byte.exe) |
+| GhostPort | A local-first Python CLI for inspecting TCP ports, listening processes, and HTTP responses, with a pixel-art ghost mascot. | [GhostPort guide](GhostPort) |
+| ModManifest | A read-only Python CLI that inspects, validates, and audits Sims 4 and inZOI mod packages. | [ModManifest guide](ModManifest) |
 | CyberStudios VS Code themes | Eight standalone color themes in the v1.0.0 installer collection. | [VS Code themes](VS-Code-Themes) |
 | Cybercore Cotton Candy | Soft & Vivid VS Code settings presets. | [Theme library](Theme-Library) |
 | CyberStudios Blender themes | Twenty Blender XML themes, plus the Theme Switcher add-on for applying them. | [Blender themes](Blender-Themes) |

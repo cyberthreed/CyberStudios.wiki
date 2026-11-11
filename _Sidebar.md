@@ -8,6 +8,8 @@
 - [⌘ VS Code themes](VS-Code-Themes)
 - [✿ Blender themes](Blender-Themes)
 - [🐈‍⬛ Byte.exe](Byte.exe)
+- [👻 GhostPort](GhostPort)
+- [▦ ModManifest](ModManifest)
 - [▦ Projects](Projects)
 - [▒ ASCII ART](ASCII-Art)
 - [♡ About the studio](About-CyberStudios)
