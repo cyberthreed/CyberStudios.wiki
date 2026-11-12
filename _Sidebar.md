@@ -10,6 +10,7 @@
 - [🐈‍⬛ Byte.exe](Byte.exe)
 - [👻 GhostPort](GhostPort)
 - [▦ ModManifest](ModManifest)
+- [⌘ ModKit](ModKit)
 - [▦ Projects](Projects)
 - [▒ ASCII ART](ASCII-Art)
 - [♡ About the studio](About-CyberStudios)
