@@ -8,12 +8,13 @@
 
 | Mod | Inside | Get it |
 | --- | --- | --- |
+| [Color UI Toggle](Color-UI-Toggle) | 21 HUD/UI themes plus Off, theme cycling, and saved selections. Requires UE4SS. | [Guide](Color-UI-Toggle) · [Source](https://github.com/cyberthreed/CyberStudios-ModKit/tree/main/ColorTogglerUI) · [Nexus profile](https://www.nexusmods.com/cyberthreed) |
 | TipsyZois | Five intoxication stages, custom emotions, drunk interactions, and hangovers. | [Nexus Mods](https://www.nexusmods.com/inzoi/mods/1691) · [CurseForge](https://legacy.curseforge.com/inzoi/mod/tipsyzois-899d9ec7) · [Source](https://github.com/cyberthreed/CyberStudios-ModKit/tree/main/TipsyZois) |
 | PowerNaps | Makes power naps faster and more convenient, focused on the Take Power Nap interaction. | [CurseForge](https://legacy.curseforge.com/inzoi/mod/powernaps-2ff0947d) · Nexus Mods listing coming soon |
 | PajamaParty | A custom social event that introduces pajama parties. | [CurseForge](https://legacy.curseforge.com/inzoi/mod/pajamaparty-f2d852db) · Nexus Mods listing coming soon |
 | AllowProposalOnVacation | Removes the restriction preventing marriage proposals while traveling or on vacation. | [CurseForge](https://legacy.curseforge.com/inzoi/mod/allowproposalonvacation-566b7d98) · Nexus Mods listing coming soon |
 
-Source is currently published for TipsyZois, with the others to follow. Mod downloads and release details are also on [cyberthreed on Nexus Mods](https://www.nexusmods.com/cyberthreed).
+Source is published for TipsyZois and Color UI Toggle, with other projects to follow. Mod downloads and release details are also on [cyberthreed on Nexus Mods](https://www.nexusmods.com/cyberthreed).
 
 ## 🔒 source-available
 
